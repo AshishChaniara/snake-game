@@ -1,0 +1,4 @@
+{
+  "name": "snake-game",
+  "spa_fallback": "/index.html"
+}
